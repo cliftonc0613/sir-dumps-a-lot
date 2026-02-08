@@ -34,8 +34,9 @@ Following Clifton's proven contractor aesthetic:
 
 ### 🎨 Color Palette
 
-- **Primary Navy**: #1e3a8a (Trust, reliability)
-- **Energetic Orange**: #f59e0b (Action, "Big Dump Energy")
+- **Primary**: #bada54 (Fresh, growth, energy)
+- **Secondary**: #584636 (Earthy, reliable, grounded) 
+- **Accent**: #bada54 (Action, "Big Dump Energy")
 - **Clean White**: #ffffff (Space, cleanliness)
 - **Slate Grays**: #64748b, #334155 (Professional text)
 

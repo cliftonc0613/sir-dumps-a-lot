@@ -9,11 +9,14 @@
 /* Custom Properties for Consistent Theming */
 :root {
     /* Color Palette - Sir Dumps A Lot Brand */
-    --navy-900: #1e3a8a;
-    --navy-800: #1e40af;
-    --navy-700: #1d4ed8;
-    --orange-500: #f59e0b;
-    --orange-600: #d97706;
+    --primary-500: #bada54;
+    --primary-600: #a8c44a;
+    --primary-700: #96af40;
+    --secondary-500: #584636;
+    --secondary-600: #4a3c2e;
+    --secondary-700: #3d3225;
+    --accent-500: #bada54;
+    --accent-600: #a8c44a;
     --slate-50: #f8fafc;
     --slate-100: #f1f5f9;
     --slate-600: #475569;
@@ -73,7 +76,7 @@
 
 /* Custom Button Styles */
 .btn-primary {
-    background: linear-gradient(135deg, var(--orange-500) 0%, var(--orange-600) 100%);
+    background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
     border: none;
     border-radius: var(--radius-lg);
     padding: var(--space-md) var(--space-xl);
@@ -87,7 +90,7 @@
 .btn-primary:hover {
     transform: translateY(-2px);
     box-shadow: var(--shadow-xl);
-    background: linear-gradient(135deg, var(--orange-600) 0%, #c26100 100%);
+    background: linear-gradient(135deg, var(--primary-600) 0%, #c26100 100%);
 }
 
 .btn-secondary {
@@ -102,7 +105,7 @@
 
 .btn-secondary:hover {
     background: white;
-    color: var(--navy-900);
+    color: var(--secondary-600);
     transform: translateY(-1px);
 }
 
@@ -119,7 +122,7 @@ nav a::after {
     height: 2px;
     bottom: -4px;
     left: 0;
-    background-color: var(--orange-500);
+    background-color: var(--primary-500);
     transition: width var(--transition-base);
 }
 
@@ -174,7 +177,7 @@ nav a:hover::after {
     top: -10px;
     left: 20px;
     font-size: 4rem;
-    color: var(--orange-500);
+    color: var(--primary-500);
     opacity: 0.3;
     line-height: 1;
 }
@@ -208,7 +211,7 @@ nav a:hover::after {
 
 /* Gradient Backgrounds */
 .gradient-navy {
-    background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-700) 100%);
+    background: linear-gradient(135deg, var(--secondary-600) 0%, var(--secondary-500) 100%);
 }
 
 /* Trust Badge Styling */
@@ -223,7 +226,7 @@ nav a:hover::after {
 
 /* Step Number Styling */
 .step-number {
-    background: linear-gradient(135deg, var(--orange-500) 0%, var(--orange-600) 100%);
+    background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
     border-radius: 50%;
     width: 5rem;
     height: 5rem;
@@ -275,7 +278,7 @@ a[href^="tel:"]:hover {
 
 /* Local Authority Badge */
 .local-badge {
-    background: linear-gradient(45deg, var(--orange-500), #fbbf24);
+    background: linear-gradient(45deg, var(--primary-500), #fbbf24);
     color: white;
     padding: var(--space-xs) var(--space-sm);
     border-radius: var(--radius-md);
@@ -317,7 +320,7 @@ a[href^="tel:"]:hover {
     text-align: center;
     box-shadow: var(--shadow-lg);
     transition: all var(--transition-base);
-    border-top: 4px solid var(--orange-500);
+    border-top: 4px solid var(--primary-500);
 }
 
 .contact-card:hover {
@@ -427,7 +430,7 @@ button:focus,
 a:focus,
 input:focus,
 textarea:focus {
-    outline: 2px solid var(--orange-500);
+    outline: 2px solid var(--primary-500);
     outline-offset: 2px;
 }
 
